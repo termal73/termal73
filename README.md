@@ -6,6 +6,8 @@
 <a href="https://www.linkedin.com/in/cristian-basso-sune"><img src="assets/b-linkedin.webp" height="40" alt="LinkedIn"></a>
 </p>
 
+<p align="center"><b>Español</b> · <a href="https://github.com/termal73/termal73/blob/main/README.en.md">English</a></p>
+
 <p>
 <a href="https://portfolio.wiishare.es/#premios"><img src="assets/ctf-olympics.webp" width="32.9%" alt="Primer puesto en la CTF Olympics del Talent Arena, MWC 2026"></a>
 <a href="https://portfolio.wiishare.es/writeups/catskills-2025/"><img src="assets/catskills.webp" width="32.9%" alt="Oro en CatSkills 2025, Ciberseguridad. Writeup"></a>
